@@ -1,0 +1,4 @@
+# Ne pas mettre dans le dépôt : poids, traces volumineuses, logs TensorBoard
+best.pth
+traces/*.json
+runs/
